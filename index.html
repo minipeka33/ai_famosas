@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Las IAs más famosas</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #e0f7fa, #f1f8e9);
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #00796b;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        section {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            margin: 40px;
+            gap: 30px;
+        }
+
+        .ai-card {
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            width: 320px;
+            text-align: center;
+            padding: 20px;
+            transition: transform 0.3s;
+        }
+
+        .ai-card:hover {
+            transform: scale(1.05);
+        }
+
+        .ai-card img {
+            width: 100%;
+            height: 180px;
+            border-radius: 10px;
+            object-fit: cover;
+        }
+
+        footer {
+            background-color: #004d40;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        @media (max-width: 600px) {
+            section {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Las Inteligencias Artificiales Más Famosas</h1>
+        <p>Descubre las IA que están transformando el mundo</p>
+    </header>
+
+    <section>
+        <div class="ai-card">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/0/04/ChatGPT_logo.svg" alt="ChatGPT">
+            <h2>ChatGPT (OpenAI)</h2>
+            <p>Un modelo de lenguaje avanzado desarrollado por OpenAI. Es capaz de mantener conversaciones, generar texto, código, y mucho más.</p>
+        </div>
+
+        <div class="ai-card">
+            <img src="img/gemini.jpg" alt="Gemini IA">
+            <h2>Gemini (Google DeepMind)</h2>
+            <p>La inteligencia artificial de Google, diseñada para competir con ChatGPT. Combina lenguaje, razonamiento y capacidades multimodales.</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2025 - Creado por [minipeka] | Proyecto sobre IA</p>
+    </footer>
+</body>
+</html>
